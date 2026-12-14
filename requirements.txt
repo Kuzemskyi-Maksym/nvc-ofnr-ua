@@ -1,0 +1,32 @@
+# core
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy
+matplotlib
+tqdm
+python-dotenv
+jupyterlab
+ipywidgets
+
+# NLP
+torch            # встановлювати під свою CUDA: https://pytorch.org/get-started/locally/
+transformers
+datasets
+accelerate
+evaluate
+sentencepiece
+stanza           # сегментація на речення (uk)
+
+# дані
+convokit         # Conversations Gone Awry
+huggingface_hub
+
+# розмітка LLM
+anthropic
+openai
+google-genai
+
+# узгодженість розмітки
+krippendorff

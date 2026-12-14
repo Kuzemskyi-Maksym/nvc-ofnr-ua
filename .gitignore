@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# секрети
+.env
+
+# дані й моделі
+data/raw/
+data/interim/
+data/labeled/
+data/cache/
+models/
+runs/
+wandb/
+*.safetensors
+*.bin
+*.pt
+
+# ОС
+.DS_Store
+Thumbs.db
